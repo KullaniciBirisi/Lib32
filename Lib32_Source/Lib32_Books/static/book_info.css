@@ -1,0 +1,141 @@
+body {
+    background-color: black;
+    font-family: "Barlow", sans-serif;
+    margin: 0;
+}
+
+.background {
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    background-image: url("images/kitap.png");
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.base {
+    display: flex;
+    position: relative;
+    width: 100%;
+    margin: 0;
+}
+
+.flag {
+    position: sticky;
+    width: 2000px;
+    height: 85px;
+    top: 0;
+    left: 0;
+    background-color: rgba(240, 240, 240, 1);
+    z-index: 5;
+}
+
+.logo {
+    position: absolute;
+    height: 70px;
+    width: 150px;
+    left: -10px;
+    padding-bottom: 12px;
+    background-image: url("images/lib32_logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 6;
+}
+
+.logo_text {
+    position: absolute;
+    height: 60px;
+    width: 200px;
+    left: 140px;
+    padding: 10px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+
+.admin_log {
+    position: absolute;
+    height: 60px;
+    width: 200px;
+    right: 0;
+    padding: 10px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+
+.admin_log > a:link,
+.admin_log > a:visited,
+.admin_log > a:hover,
+.admin_log > a:active {
+    color: black;
+    text-decoration: none;
+}
+
+.wrapper {
+    position: absolute;
+    top: 120px;
+    width: 1200px;
+    left: 10%;
+    margin: 0 auto;
+    padding: 0;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 53% 47%;
+    background: rgba(222, 222, 222, 0.8);
+    border-radius: 3px;
+    border: 25px solid rgba(189, 189, 189, 0);
+    list-style-type: none;
+}
+
+.wrapper div {
+    border-radius: 3px;
+}
+
+.infos {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    width: 600px;
+    margin: 0.5%;
+    padding-left: 5px;
+    font-size: 20px;
+    white-space: nowrap; 
+    overflow: hidden;  
+    text-overflow: ellipsis;
+    z-index: 7;
+}
+
+.infos > div > div {
+    display: grid;
+    align-items: center;
+    height: 35px;
+    width: 300px;
+    margin: 2%;
+    padding-left: 5px;
+    font-size: 20px;
+    white-space: nowrap; 
+    overflow: hidden;  
+    text-overflow: ellipsis;
+}
+
+.infos > div > div:nth-child(odd) {
+    background-color: #bdbdbd;
+    outline-color: #bdbdbd;
+}
+
+.infos > div > div:nth-child(even) {
+    background-color: #707070;
+    outline-color: #707070;
+}
+
+.back_cover_text {
+    margin: 1.5%;
+    padding: 7px;
+    font-size: 20px;
+    background-color: #bdbdbd;
+}

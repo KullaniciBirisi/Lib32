@@ -1,0 +1,52 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <title>Ana Sayfa - Lib32</title>
+    
+    <link rel="icon" type="image/png" href="{% static 'images/favicon.ico' %}">
+    <link rel="stylesheet" href="{% static 'home_style.css' %}">
+    <script src="{% static 'home_script.js'%}"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class = "base">
+        <div class="background"></div>
+        <div class="flag">
+            <div id="clickLogo" class="logo"></div>
+            <div class="logo_text">Elektronik Kütüphane</div>
+            <div class="admin_log"><a href="/admin">Admin Girişi</a></div>
+        </div>
+        <div class="research"></div>
+        <ul class="wrapper">
+            <div class="head_things">
+                <li class="search_box">
+                    <label for="search"></label>
+                    <input type="text" id="search" placeholder="Kütüphanede Arayın..." class="search_input">
+                    <button class="search_button" onclick="filter_book()">Ara</button>
+                </li>
+                <li class="header">
+                    <div class="name">Kitap İsmi</div>
+                    <div class="author">Yazar</div>
+                    <div class="publishing_house">Yayınevi</div>
+                    <div class="page_count">Sayfa Sayısı</div>
+                    <div class="is_borrowed">Ödünç Alınabilir mi?</div>
+                </li>
+            </div>
+            <div id="list">
+                {% for book in lib_book %}
+                <li class="one_list" data-slug={{book.slug}}>
+                    <div class="name">{{book.name}}</div>
+                    <div class="author">{{book.author}}</div>
+                    <div class="publishing_house">{{book.publishing_house}}</div>
+                    <div class="page_count">{{book.page_count}}</div>
+                    <div class="is_borrowed">{{book.is_borrowed}}</div>
+                </li>
+                {% endfor %}
+            </div>       
+        </ul>
+    </div>
+</body>
+</html>

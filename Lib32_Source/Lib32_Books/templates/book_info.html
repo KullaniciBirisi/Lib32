@@ -1,0 +1,51 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <title>{{lib_book.name}} - Lib32</title>
+    
+    <link rel="icon" type="image/png" href="{% static 'images/favicon.ico' %}">
+    <link rel="stylesheet" href="{% static 'book_info.css' %}">
+    <script src="{% static 'book_info.js'%}"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class = "base">
+    <div class="background"></div>
+    <div class="flag">
+      <div id="clickLogo" class="logo"></div>
+      <div class="logo_text">Elektronik Kütüphane</div>
+      <div class="admin_log">
+        <a href="/admin">Admin Girişi</a></div>
+      </div>
+    <div class="wrapper">
+      <div class="infos">
+        <div class="info_type">
+          <div class="name">Kitap İsmi:</div>
+          <div class="original_name">Orijinal Adı:</div>
+          <div class="author">Yazar:</div>
+          <div class="translator">Çevirmen:</div>
+          <div class="publish_date">Yayın Tarihi:</div>
+          <div class="publishing_house">Yayınevi:</div>
+          <div class="page_count">Sayfa Sayısı:</div>
+          <div class="is_borrowed">Ödünç Alınabilir mi?:</div>
+          <div class="returning_time">Kütüphaneye Geri Teslim Tarihi:</div>
+        </div>
+        <div class="book_infos">
+          <div class="name">{{lib_book.name}}</div>
+          <div class="original_name">{{lib_book.original_name}}</div>
+          <div class="author">{{lib_book.author}}</div>
+          <div class="translator">{{lib_book.translator}}</div>
+          <div class="publish_date">{{lib_book.publish_date}}</div>
+          <div class="publishing_house">{{lib_book.publishing_house}}</div>
+          <div class="page_count">{{lib_book.page_count}}</div>
+          <div class="is_borrowed">{{lib_book.is_borrowed}}</div>
+          <div class="returning_time">{{lib_book.returning_time}}</div>
+        </div>
+      </div>
+      <div class="back_cover_text">{{lib_book.back_cover_text}}</div>
+    </div>
+  </div>
+</body>
